@@ -1,4 +1,14 @@
 ## Hi there 👋
+## Hey 👋, This is Yodit Lemessa
+[![Gmail Badge](https://img.shields.io/badge/-yoditlemessa22@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:yoditlemessa22@gmail.com)](mailto:yoditlemessa22@gmail.com) 
+[![Linkedin Badge](https://img.shields.io/badge/-linkedin.com/in/ yodit-lemessa-582ab8213-0072b1?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/linkedin.com/in/ yodit-lemessa-582ab8213/)](https://www.linkedin.com/in/linkedin.com/in/ yodit-lemessa-582ab8213/) [![Github Badge](https://img.shields.io/badge/-judajuded2012-grey?style=flat&logo=github&logoColor=white&link=https://github.com/judajuded2012/)](https://www.github.com/judajuded2012/) <p align='left'>Business Intelligence Analyst | Data Analyst Enthusiast |
+Skilled in SQL, Python (Pandas, NumPy), Tableau, Power BI, ML, AI, NLP, and Data visualization.
+Passionate about turning complex data into actionable insights and building dashboards that drive decision-making</p><p align='left'> You can view my resume <a href='https://docs.google.com/document/d/1QzUI_3Gal6d5fpeliJSwQZ1dBpYvQRF-yNA_57UoCcQ/edit?tab=t.0#heading=h.rjloloffs6u3 ' target=_blank><u>here</u>.</a></p>
+## Some of my Github Stats
+<p align=left> <img src=https://komarev.com/ghpvc/?username=judajuded2012 alt=judajuded2012 /> </p>
+
+[![Github stats](https://github-readme-stats.vercel.app/api?username=judajuded2012&show_icons=true&include_all_commits=true)](https://github.com/judajuded2012/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=judajuded2012&layout=compact)](https://github.com/judajuded2012/github-readme-stats)
 
 <!--
 **judajuded2012/judajuded2012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
